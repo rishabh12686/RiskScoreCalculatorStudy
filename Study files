@@ -1,0 +1,10 @@
+calculator = RiskScoreCalculator(strategy="weighted_noisy_or")
+sample_payload = {
+    "violations": [
+        {"type": "phone", "severity": 0.8},
+        {"type": "tab_switch", "severity": 0.5},
+        {"type": "gaze_deviation", "severity": 0.3}
+    ]
+}
+result = calculator.calculate(sample_payload)
+print(f"Calculated Risk Score: {result}")
